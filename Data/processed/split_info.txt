@@ -1,0 +1,4 @@
+Cutoff date: 2021-03-10
+Train rows: 160
+Test rows: 40
+Vocabulary size: 3457
